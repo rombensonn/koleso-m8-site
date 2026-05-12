@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="390" viewBox="0 0 560 390" role="img" aria-labelledby="title desc">
+  <title id="title">Магазин автомасел Колесо М8</title>
+  <desc id="desc">Плейсхолдер под фото магазина автомасел и зоны замены масла.</desc>
+  <rect width="560" height="390" rx="28" fill="#F5F3EF"/>
+  <rect x="44" y="64" width="472" height="250" rx="24" fill="#fff" stroke="rgba(20,20,20,.1)"/>
+  <path d="M161 92h104v222H161z" fill="#111114"/>
+  <path d="M187 92h52l13 40h-78l13-40Z" fill="#242428"/>
+  <path d="M184 166h58v70h-58z" fill="#FF4D18"/>
+  <path d="M319 110h66l41 46v158H319z" fill="#111114"/>
+  <path d="M385 110v46h41" fill="#242428"/>
+  <path d="M342 200h62v74h-62z" fill="#FF8A00"/>
+  <text x="64" y="354" fill="#5E5E5E" font-family="Arial, sans-serif" font-size="22" font-weight="700">Замените на реальные фото магазина автомасел</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="360" viewBox="0 0 540 360" role="img" aria-labelledby="title desc">
+  <title id="title">Кузовной ремонт автомобиля в Мытищах</title>
+  <desc id="desc">Плейсхолдер под фото кузовного ремонта и покраски автомобиля.</desc>
+  <rect width="540" height="360" rx="26" fill="#111114"/>
+  <path d="M92 222h352l-36-70H145l-53 70Z" fill="#FF4D18"/>
+  <path d="M151 152l37-52h161l59 52" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity=".82"/>
+  <circle cx="167" cy="232" r="36" fill="#242428" stroke="#fff" stroke-width="9"/>
+  <circle cx="373" cy="232" r="36" fill="#242428" stroke="#fff" stroke-width="9"/>
+  <path d="M84 90h92M84 122h55M365 70l28 28M429 86l-36 36" stroke="#FF8A00" stroke-width="12" stroke-linecap="round"/>
+  <text x="52" y="322" fill="#fff" font-family="Arial, sans-serif" font-size="22" font-weight="700">Фото работ можно добавить после согласования</text>
+</svg>

@@ -1,0 +1,23 @@
+.breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  &:not(:last-child)::after {
+    content: '/';
+    color: rgba(20, 20, 20, 0.34);
+  }
+
+  a {
+    color: var(--color-text);
+  }
+}

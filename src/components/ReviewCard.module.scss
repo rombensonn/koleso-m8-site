@@ -1,0 +1,44 @@
+.card {
+  position: relative;
+  display: grid;
+  gap: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 18px;
+  padding: 20px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateY(0) rotate(0);
+  transition:
+    transform 220ms ease,
+    background 220ms ease,
+    border-color 220ms ease;
+  animation: cardRise 520ms ease both;
+
+  svg {
+    width: 24px;
+    height: 24px;
+    color: var(--color-accent-2);
+  }
+
+  p {
+    color: rgba(255, 255, 255, 0.72);
+  }
+
+  &:hover {
+    transform: translateY(-6px) rotate(-0.5deg);
+    border-color: rgba(255, 138, 0, 0.42);
+    background: rgba(255, 255, 255, 0.12);
+  }
+}
+
+@keyframes cardRise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

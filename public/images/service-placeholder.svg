@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="390" viewBox="0 0 560 390" role="img" aria-labelledby="title desc">
+  <title id="title">Фото сервиса Колесо М8</title>
+  <desc id="desc">Плейсхолдер под будущую реальную фотографию автосервиса.</desc>
+  <rect width="560" height="390" rx="28" fill="#111114"/>
+  <path d="M0 310c85-34 160-33 226 2 77 41 160 44 250 5 32-14 60-21 84-22v95H0v-80Z" fill="#242428"/>
+  <circle cx="410" cy="132" r="78" fill="#FF4D18" opacity=".18"/>
+  <circle cx="410" cy="132" r="48" fill="none" stroke="#FF8A00" stroke-width="10"/>
+  <circle cx="410" cy="132" r="17" fill="#FF4D18"/>
+  <path d="M74 117h230M74 160h172M74 203h210" stroke="#fff" stroke-width="16" stroke-linecap="round" opacity=".86"/>
+  <text x="74" y="273" fill="#fff" font-family="Arial, sans-serif" font-size="24" font-weight="700">Замените на реальные фото сервиса</text>
+</svg>

@@ -1,0 +1,16 @@
+@mixin container {
+  width: min(100% - 32px, var(--container));
+  margin-inline: auto;
+}
+
+@mixin focus-ring {
+  outline: 3px solid rgba(255, 77, 24, 0.34);
+  outline-offset: 3px;
+}
+
+@mixin dark-section {
+  color: #fff;
+  background:
+    radial-gradient(circle at top right, rgba(255, 77, 24, 0.24), transparent 30%),
+    linear-gradient(135deg, var(--color-dark), var(--color-graphite));
+}
